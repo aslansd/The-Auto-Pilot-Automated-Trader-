@@ -1,0 +1,6 @@
+{
+  "name": "The Auto-Pilot",
+  "description": "An advanced automated hands-off trading app based on reinforcement learning strategies and historical database backtesting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
